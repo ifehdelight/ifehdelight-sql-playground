@@ -24,12 +24,13 @@ By the end of this stage, I should be able to:
 
 Lessons
 
-No.| Lesson| Directory
-01| Understanding Databases and SQL| "01-databases-and-sql/"
-02| PostgreSQL Environment and Setup| "02-postgresql-environment/"
-03| Creating Databases and Tables| "03-database-and-table-creation/"
-04| SQL Data Types| "04-sql-data-types/"
-05| Inserting Data| "05-inserting-data/"
+| No. | Lesson | Directory |
+| --- | --- | --- |
+| 01 | Understanding Databases and SQL | "01-databases-and-sql/" |
+| 02 | PostgreSQL Environment and Setup | "02-postgresql-environment/" |
+| 03 | Creating Databases and Tables | "03-database-and-table-creation/" |
+| 04 | SQL Data Types | "04-sql-data-types/" |
+| 05 | Inserting Data | "05-inserting-data/" |
 
 Lesson Requirements
 
