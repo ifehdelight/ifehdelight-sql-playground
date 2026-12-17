@@ -79,6 +79,7 @@ Consider a student management application.
 
 A simplified architecture looks like this:
 
+```text
 User
  |
  v
@@ -98,6 +99,7 @@ Database
  |
  v
 Tables and Records
+```
 
 Each component has a responsibility.
 
@@ -129,6 +131,7 @@ A single PostgreSQL installation can manage a cluster containing multiple databa
 
 For example:
 
+```text
 PostgreSQL Server
        |
        v
@@ -141,6 +144,7 @@ PostgreSQL Cluster
        |---- school_management
        |
        |---- ecommerce
+```
 
 Each database can contain its own tables, indexes, and other database objects.
 
