@@ -28,13 +28,14 @@ Exercise 3: PostgreSQL Utilities
 
 Explain the purpose of each command:
 
-Command| Purpose
-"initdb"| 
-"pg_ctl"| 
-"psql"| 
-"pg_ctl status"| 
-"pg_ctl start"| 
-"pg_ctl stop"| 
+| Command | Purpose |
+| --- | --- |
+| "initdb" |  |
+| "pg_ctl" |  |
+| "psql" |  |
+| "pg_ctl status" |  |
+| "pg_ctl start" |  |
+| "pg_ctl stop" |  |
 
 Exercise 4: Understanding Connections
 
@@ -56,14 +57,15 @@ Exercise 5: SQL vs psql Commands
 
 Classify each command as either an SQL statement or a "psql" meta-command.
 
-Command| Classification
-"SELECT version();"| 
-"\l"| 
-"CREATE TABLE students (id INTEGER);"| 
-"\dt"| 
-"SELECT current_database();"| 
-"\conninfo"| 
-"\q"| 
+| Command | Classification |
+| --- | --- |
+| "SELECT version();" |  |
+| "\l" |  |
+| "CREATE TABLE students (id INTEGER);" |  |
+| "\dt" |  |
+| "SELECT current_database();" |  |
+| "\conninfo" |  |
+| "\q" |  |
 
 Explain why SQL statements and psql meta-commands are different.
 
