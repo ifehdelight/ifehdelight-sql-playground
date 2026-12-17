@@ -141,14 +141,15 @@ These are related concepts, but they are not interchangeable.
 
 Databases are used in practically every major software category.
 
-Application| Example of stored data
-Banking| Accounts and transactions
-E-commerce| Products and orders
-Social media| Users and posts
-Universities| Students and results
-Healthcare| Appointments and records
-Transportation| Trips and bookings
-AI applications| Users, documents and application data
+| Application | Example of stored data |
+| --- | --- |
+| Banking | Accounts and transactions |
+| E-commerce | Products and orders |
+| Social media | Users and posts |
+| Universities | Students and results |
+| Healthcare | Appointments and records |
+| Transportation | Trips and bookings |
+| AI applications | Users, documents and application data |
 
 A backend engineer will frequently interact with databases because applications need persistent data storage.
 
@@ -289,10 +290,11 @@ It represents information through relations, which are commonly implemented as t
 
 Consider a student table:
 
-id| name| department| age
-1| Emmanuel| Software Engineering| 18
-2| Daniel| Computer Science| 20
-3| Sarah| Software Engineering| 19
+| id | name | department | age |
+| --- | --- | --- | --- |
+| 1 | Emmanuel | Software Engineering | 18 |
+| 2 | Daniel | Computer Science | 20 |
+| 3 | Sarah | Software Engineering | 19 |
 
 This table represents student records.
 
@@ -384,15 +386,17 @@ Imagine two tables.
 
 Students
 
-id| name
-1| Emmanuel
-2| Daniel
+| id | name |
+| --- | --- |
+| 1 | Emmanuel |
+| 2 | Daniel |
 
 Courses
 
-id| course_name
-101| Database Systems
-102| Programming
+| id | course_name |
+| --- | --- |
+| 101 | Database Systems |
+| 102 | Programming |
 
 A university may need to know which students register for which courses.
 
@@ -455,11 +459,12 @@ DDL commands define and modify database structures.
 
 Common commands:
 
-Command| Purpose
-CREATE| Create database objects
-ALTER| Modify existing structures
-DROP| Remove database objects
-TRUNCATE| Remove all rows from a table
+| Command | Purpose |
+| --- | --- |
+| CREATE | Create database objects |
+| ALTER | Modify existing structures |
+| DROP | Remove database objects |
+| TRUNCATE | Remove all rows from a table |
 
 Example:
 
@@ -476,10 +481,11 @@ DML commands manipulate data stored in database objects.
 
 Common commands:
 
-Command| Purpose
-INSERT| Add records
-UPDATE| Modify records
-DELETE| Remove records
+| Command | Purpose |
+| --- | --- |
+| INSERT | Add records |
+| UPDATE | Modify records |
+| DELETE | Remove records |
 
 Example:
 
@@ -511,9 +517,10 @@ DCL concerns permissions and access control.
 
 Common commands:
 
-Command| Purpose
-GRANT| Give permissions
-REVOKE| Remove permissions
+| Command | Purpose |
+| --- | --- |
+| GRANT | Give permissions |
+| REVOKE | Remove permissions |
 
 Example:
 
@@ -527,11 +534,12 @@ TCL commands manage transactions.
 
 Common commands:
 
-Command| Purpose
-BEGIN| Start a transaction
-COMMIT| Make transaction changes permanent
-ROLLBACK| Undo uncommitted transaction changes
-SAVEPOINT| Create a point within a transaction to which you can roll back
+| Command | Purpose |
+| --- | --- |
+| BEGIN | Start a transaction |
+| COMMIT | Make transaction changes permanent |
+| ROLLBACK | Undo uncommitted transaction changes |
+| SAVEPOINT | Create a point within a transaction to which you can roll back |
 
 Example:
 
@@ -729,10 +737,11 @@ Exercise 3
 
 Consider this table:
 
-id| name| department| age
-1| Emmanuel| Software Engineering| 18
-2| Daniel| Computer Science| 20
-3| Sarah| Software Engineering| 19
+| id | name | department | age |
+| --- | --- | --- | --- |
+| 1 | Emmanuel | Software Engineering | 18 |
+| 2 | Daniel | Computer Science | 20 |
+| 3 | Sarah | Software Engineering | 19 |
 
 Identify:
 
@@ -779,17 +788,18 @@ In this lesson, we established the conceptual foundations of relational database
 
 The most important distinctions are:
 
-Term| Meaning
-Data| Raw facts and values
-Database| Organised collection of data
-DBMS| Software for managing databases
-RDBMS| DBMS based on the relational model
-Table| Structured collection of related records
-Row| Individual record
-Column| Attribute of a table
-Schema| Organisation and structure of database objects
-SQL| Language for communicating with relational databases
-PostgreSQL| Open-source relational database management system
+| Term | Meaning |
+| --- | --- |
+| Data | Raw facts and values |
+| Database | Organised collection of data |
+| DBMS | Software for managing databases |
+| RDBMS | DBMS based on the relational model |
+| Table | Structured collection of related records |
+| Row | Individual record |
+| Column | Attribute of a table |
+| Schema | Organisation and structure of database objects |
+| SQL | Language for communicating with relational databases |
+| PostgreSQL | Open-source relational database management system |
 
 The major SQL command categories are:
 
