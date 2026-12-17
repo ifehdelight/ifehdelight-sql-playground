@@ -312,13 +312,15 @@ A database can contain multiple tables.
 
 For example:
 
+```text
 university_database
-    |
-    |--- students
-    |--- departments
-    |--- courses
-    |--- lecturers
-    |--- registrations
+|
++--- students
++--- departments
++--- courses
++--- lecturers
++--- registrations
+```
 
 Each table represents a particular type of entity or relationship.
 
@@ -642,6 +644,7 @@ The general process looks like this:
 
 Simplified architecture:
 
+```text
 USER
   |
   v
@@ -665,6 +668,7 @@ FRONTEND
   |
   v
 USER
+```
 
 Important: frontend applications generally should not connect directly to a private production database. A backend or another properly secured service should enforce authentication, authorisation, and data access rules.
 
