@@ -27,17 +27,18 @@ By completing this curriculum, I aim to:
 
 Curriculum
 
-Stage| Topic| Status
-01| SQL Foundations| In Progress
-02| Retrieving and Filtering Data| Upcoming
-03| Modifying Data| Upcoming
-04| Database Structure and Constraints| Upcoming
-05| Relationships and Joins| Upcoming
-06| Aggregation| Upcoming
-07| Advanced SQL| Upcoming
-08| Transactions and Performance| Upcoming
-09| PostgreSQL Features and Administration| Upcoming
-10| Practical Database Projects| Upcoming
+| Stage | Topic | Status |
+| --- | --- | --- |
+| 01 | SQL Foundations | In Progress |
+| 02 | Retrieving and Filtering Data | Upcoming |
+| 03 | Modifying Data | Upcoming |
+| 04 | Database Structure and Constraints | Upcoming |
+| 05 | Relationships and Joins | Upcoming |
+| 06 | Aggregation | Upcoming |
+| 07 | Advanced SQL | Upcoming |
+| 08 | Transactions and Performance | Upcoming |
+| 09 | PostgreSQL Features and Administration | Upcoming |
+| 10 | Practical Database Projects | Upcoming |
 
 ---
 
@@ -96,17 +97,18 @@ Engineering Principles
 ---
 Curriculum
 
-Stage| Topic| Status
-01| SQL Foundations| In Progress
-02| Retrieving and Filtering Data| Upcoming
-03| Modifying Data| Upcoming
-04| Database Structure and Constraints| Upcoming
-05| Relationships and Joins| Upcoming
-06| Aggregation| Upcoming
-07| Advanced SQL| Upcoming
-08| Transactions and Performance| Upcoming
-09| PostgreSQL Features and Administration| Upcoming
-10| Practical Database Projects| Upcoming
+| Stage | Topic | Status |
+| --- | --- | --- |
+| 01 | SQL Foundations | In Progress |
+| 02 | Retrieving and Filtering Data | Upcoming |
+| 03 | Modifying Data | Upcoming |
+| 04 | Database Structure and Constraints | Upcoming |
+| 05 | Relationships and Joins | Upcoming |
+| 06 | Aggregation | Upcoming |
+| 07 | Advanced SQL | Upcoming |
+| 08 | Transactions and Performance | Upcoming |
+| 09 | PostgreSQL Features and Administration | Upcoming |
+| 10 | Practical Database Projects | Upcoming |
 
 Stage 01 — SQL Foundations
 
