@@ -22,13 +22,14 @@ Exercise 2: Understanding Clusters
 
 Exercise 3: PostgreSQL Utilities
 
-Command| Purpose
-"initdb"| Initialises a new PostgreSQL cluster.
-"pg_ctl"| Controls the PostgreSQL server.
-"psql"| Opens the PostgreSQL interactive terminal client.
-"pg_ctl status"| Checks whether the server is running.
-"pg_ctl start"| Starts the server.
-"pg_ctl stop"| Stops the server.
+| Command | Purpose |
+| --- | --- |
+| "initdb" | Initialises a new PostgreSQL cluster. |
+| "pg_ctl" | Controls the PostgreSQL server. |
+| "psql" | Opens the PostgreSQL interactive terminal client. |
+| "pg_ctl status" | Checks whether the server is running. |
+| "pg_ctl start" | Starts the server. |
+| "pg_ctl stop" | Stops the server. |
 
 The "pg_ctl" commands also require the correct data directory, usually supplied through "-D".
 
@@ -48,14 +49,15 @@ Additional answers:
 
 Exercise 5: SQL vs psql Commands
 
-Command| Classification
-"SELECT version();"| SQL statement
-"\l"| psql meta-command
-"CREATE TABLE students (id INTEGER);"| SQL statement
-"\dt"| psql meta-command
-"SELECT current_database();"| SQL statement
-"\conninfo"| psql meta-command
-"\q"| psql meta-command
+| Command | Classification |
+| --- | --- |
+| "SELECT version();" | SQL statement |
+| "\l" | psql meta-command |
+| "CREATE TABLE students (id INTEGER);" | SQL statement |
+| "\dt" | psql meta-command |
+| "SELECT current_database();" | SQL statement |
+| "\conninfo" | psql meta-command |
+| "\q" | psql meta-command |
 
 SQL statements are processed by the PostgreSQL server. psql meta-commands are processed by the "psql" client.
 
