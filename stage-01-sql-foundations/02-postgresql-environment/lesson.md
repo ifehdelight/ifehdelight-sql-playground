@@ -323,12 +323,13 @@ A PostgreSQL client needs connection information.
 
 The important connection parameters include:
 
-Parameter| Meaning
-Host| Address of the PostgreSQL server
-Port| Network port used by PostgreSQL
-Database| Database to connect to
-User| PostgreSQL role used for authentication
-Password| Credential, when password authentication is configured
+| Parameter | Meaning |
+| --- | --- |
+| Host | Address of the PostgreSQL server |
+| Port | Network port used by PostgreSQL |
+| Database | Database to connect to |
+| User | PostgreSQL role used for authentication |
+| Password | Credential, when password authentication is configured |
 
 Host
 
@@ -421,14 +422,15 @@ They begin with a backslash.
 
 Examples:
 
-Command| Purpose
-"\l"| List databases
-"\c database_name"| Connect to another database
-"\dt"| List tables
-"\d table_name"| Describe a table
-"\conninfo"| Display connection information
-"\du"| List database roles
-"\q"| Exit psql
+| Command | Purpose |
+| --- | --- |
+| "\l" | List databases |
+| "\c database_name" | Connect to another database |
+| "\dt" | List tables |
+| "\d table_name" | Describe a table |
+| "\conninfo" | Display connection information |
+| "\du" | List database roles |
+| "\q" | Exit psql |
 
 For example:
 
