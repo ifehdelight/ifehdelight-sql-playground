@@ -28,11 +28,12 @@ Exercise 3 — Relational Database Structure
 
 Consider this table:
 
-id| name| department| age
-1| Emmanuel| Software Engineering| 18
-2| Daniel| Computer Science| 20
-3| Sarah| Software Engineering| 19
-4| Michael| Cyber Security| 21
+| id | name | department | age |
+| --- | --- | --- | --- |
+| 1 | Emmanuel | Software Engineering | 18 |
+| 2 | Daniel | Computer Science | 20 |
+| 3 | Sarah | Software Engineering | 19 |
+| 4 | Michael | Cyber Security | 21 |
 
 Answer:
 
