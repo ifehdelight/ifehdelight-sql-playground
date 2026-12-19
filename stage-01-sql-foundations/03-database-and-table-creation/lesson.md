@@ -38,6 +38,7 @@ PostgreSQL organises information into several levels.
 
 A simplified structure looks like this:
 
+```text
 PostgreSQL Server
        |
        v
@@ -54,6 +55,7 @@ Table
        |
        v
 Rows and Columns
+```
 
 Let's understand each level.
 
@@ -83,6 +85,7 @@ It organises database objects such as tables, views, and functions.
 
 For example:
 
+```text
 ai_ml_playground
        |
        |---- public
@@ -93,6 +96,7 @@ ai_ml_playground
        |---- administration
                |
                |---- staff
+```
 
 The "public" schema is commonly available by default.
 
