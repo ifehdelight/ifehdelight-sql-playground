@@ -106,9 +106,10 @@ A table stores related information in rows and columns.
 
 Example:
 
-id| name| department
-1| Emmanuel| Software Engineering
-2| Daniel| Computer Science
+| id | name | department |
+| --- | --- | --- |
+| 1 | Emmanuel | Software Engineering |
+| 2 | Daniel | Computer Science |
 
 2.6 Rows and Columns
 
@@ -204,11 +205,12 @@ CREATE TABLE students (
 
 This creates a table named "students" containing four columns.
 
-Column| Data type| Meaning
-id| INTEGER| Student identifier
-name| VARCHAR(100)| Student name
-department| VARCHAR(100)| Department
-age| INTEGER| Student age
+| Column | Data type | Meaning |
+| --- | --- | --- |
+| id | INTEGER | Student identifier |
+| name | VARCHAR(100) | Student name |
+| department | VARCHAR(100) | Department |
+| age | INTEGER | Student age |
 
 Understanding the Structure
 
@@ -505,11 +507,12 @@ For learning, use dedicated practice databases and tables rather than important 
 
 These commands are related but perform different operations.
 
-Operation| SQL statement| Purpose
-Create database| "CREATE DATABASE"| Creates a database
-Create table| "CREATE TABLE"| Creates a table
-Remove database| "DROP DATABASE"| Removes a database
-Remove table| "DROP TABLE"| Removes a table
+| Operation | SQL statement | Purpose |
+| --- | --- | --- |
+| Create database | "CREATE DATABASE" | Creates a database |
+| Create table | "CREATE TABLE" | Creates a table |
+| Remove database | "DROP DATABASE" | Removes a database |
+| Remove table | "DROP TABLE" | Removes a table |
 
 The order matters.
 
