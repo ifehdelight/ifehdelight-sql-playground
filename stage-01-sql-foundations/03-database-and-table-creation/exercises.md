@@ -34,12 +34,13 @@ Exercise 3: Creating Tables
 
 Write a SQL statement that creates a table called "employees" with these columns:
 
-Column| Data type
-id| INTEGER
-full_name| VARCHAR(100)
-job_title| VARCHAR(100)
-salary| NUMERIC(10,2)
-age| INTEGER
+| Column | Data type |
+| --- | --- |
+| id | INTEGER |
+| full_name | VARCHAR(100) |
+| job_title | VARCHAR(100) |
+| salary | NUMERIC(10,2) |
+| age | INTEGER |
 
 Make sure your SQL syntax is correct.
 
